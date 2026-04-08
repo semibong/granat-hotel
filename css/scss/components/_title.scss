@@ -1,0 +1,19 @@
+.title {
+    font-family: $font-second;
+    font-weight: 400;
+    font-size: 6rem;
+    line-height: 100%;
+    color: #FEFEFE;
+    margin: 0 0 3rem;
+
+    &:has(+ .subtitle) {
+        margin: 0 0 1.5rem;
+    }
+}
+
+.subtitle {
+    font-family: $font-main;
+    font-size: 1.8rem;
+    line-height: 2.5rem;
+    color: #9CA2B0;
+}

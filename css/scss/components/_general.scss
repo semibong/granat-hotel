@@ -1,0 +1,101 @@
+$lg: '(max-width: 992px)';
+$md: '(max-width: 768px)';
+$sm: '(max-width: 576px)';
+
+$font-main: "Roboto", Arial, sans-serif;
+$font-second: "Times new roman", Arial, sans-serif;
+
+$color-background: #191A2E;
+$color-primary: #F3C357;
+
+html {
+    scroll-behavior: smooth;
+    font-size: calc(100vw / 1920 * 10);
+
+    @media #{$lg} {
+        font-size: calc(100vw / 768 * 10);
+    }
+
+    @media #{$md} {
+        font-size: calc(100vw / 576 * 10);
+    }
+
+    @media #{$sm} {
+        font-size: calc(100vw / 375 * 10);
+    }
+}
+
+body {
+    font-family: $font-main;
+    font-size: 1.6rem;
+    background-color: $color-background;
+
+    &.noscroll {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        overflow-y: hidden;
+    }
+}
+
+h1, h2 {
+    font-family: $font-second;
+    font-weight: 600;
+    color: #000;
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 3.5rem;
+
+    @media #{lg} {
+        font-size: 3rem;
+        line-height: 2.5rem;
+    }
+}
+
+h2 {
+    font-size: 3rem;
+    line-height: 2.5rem;
+
+    @media #{lg} {
+        font-weight: 500;
+        font-size: 2.5rem;
+        line-height: 2rem;
+    }
+}
+
+p {
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 2.2rem;
+    margin: 0;
+
+    @media #{$lg} {
+        font-size: 1.4rem;
+        line-height: 1.8rem;
+    }
+}
+
+a {
+    font-weight: 400;
+    font-size: 1.6rem;
+    text-decoration: none;
+    color: $color-primary;
+    transition: all .2s linear;
+
+    &:hover {
+        color: $color-primary;
+    }    
+}
+
+.container {
+    max-width: 172.8rem;
+    width: 100%;
+    margin: 0 auto;
+
+    @media #{$lg} {
+        width: calc(100% - 2.8rem);
+        margin: 0 1.4rem;
+    }
+}

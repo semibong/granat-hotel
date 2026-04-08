@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отель «Гранат»</title>
+    <link rel="shortcut icon" href="images/svg/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <a href="index.html" class="header__logo">
+                <img src="images/svg/logo.svg" alt="">
+            </a>
+            <nav class="header__menu">
+                <ul>
+                    <li><a href="#">НОМЕРА</a></li>
+                    <li><a href="#">О КОМПЛЕКСЕ</a></li>
+                    <li><a href="#">АБХАЗИЯ</a></li>
+                    <li><a href="#">КОНТАКТЫ</a></li>
+                </ul>
+            </nav>
+            <div class="header__buttons">
+                <a href="#" class="header__lang">RU / EN</a>
+                <a href="#" class="header__login">ВОЙТИ</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <span>ГАГРА • АБХАЗИЯ</span>
+                    <h1>Отель «Гранат»</h1>
+                    <p>Инвестируйте в отдых на берегу Чёрного моря <br>Современный комплекс: бассейн на крыше, SPA-центр и закрытая территория</p>
+                </div>
+                <form class="hero__form">
+                    <div class="hero__form__field">
+                        <span>ЗАЕЗД</span>
+                        <div class="hero__form__input hero__form__input_date">
+                            <span class="date-display">Выберите дату</span>
+                            <input type="date" name="date-1" id="date-1">
+                        </div>
+                    </div>
+                    <div class="hero__form__field">
+                        <span>ВЫЕЗД</span>
+                        <div class="hero__form__input hero__form__input_date">
+                            <span class="date-display">Выберите дату</span>
+                            <input type="date" name="date-2" id="date-2">
+                        </div>
+                    </div>
+                    <div class="hero__form__field">
+                        <span>ВЫЕЗД</span>
+                        <div class="hero__form__input hero__form__input_guests">
+                            <select name="guests" id="guests">
+                                <option value="2">2 Взрослых</option>
+                                <option value="3">3 Взрослых</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="hero__form__field">
+                        <span>ПРОМОКОД</span>
+                        <div class="hero__form__input hero__form__input_promo">
+                            <input type="text" name="promo" id="promo" placeholder="Есть код?">
+                        </div>
+                    </div>
+                    <button type="submit">НАЙТИ НОМЕР</button>
+                </form>
+                <div class="hero__utp">
+                    <div class="hero__utp__item">
+                        <div class="hero__utp__item__image">
+                            <img src="images/svg/hero-utp-img-1.svg" alt="">
+                        </div>
+                        <p>БАССЕЙН НА КРЫШЕ</p>
+                    </div>
+                    <div class="hero__utp__item">
+                        <div class="hero__utp__item__image">
+                            <img src="images/svg/hero-utp-img-2.svg" alt="">
+                        </div>
+                        <p>10 МИН ДО МОРЯ</p>
+                    </div>
+                    <div class="hero__utp__item">
+                        <div class="hero__utp__item__image">
+                            <img src="images/svg/hero-utp-img-3.svg" alt="">
+                        </div>
+                        <p>ЗАКРЫТАЯ ТЕРРИТОРИЯ</p>
+                    </div>
+                    <div class="hero__utp__item">
+                        <div class="hero__utp__item__image">
+                            <img src="images/svg/hero-utp-img-4.svg" alt="">
+                        </div>
+                        <p>SPA-ЦЕНТР</p>
+                    </div>
+                    <div class="hero__utp__item">
+                        <div class="hero__utp__item__image">
+                            <img src="images/svg/hero-utp-img-5.svg" alt="">
+                        </div>
+                        <p>ЛЕГКО ДОБРАТЬСЯ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="rooms">
+            <div class="container">
+                <div class="rooms__header">
+                    <div>
+                        <h2 class="title">Наши номера</h2>
+                        <p class="subtitle">Дизайнерские интерьеры с видом на море и горы. <br>Полная комплектация "под ключ".</p>
+                    </div>
+                    <div class="rooms__filter">
+                        <button class="rooms__filter__item rooms__filter__item_all active" data-id="all">все</button>
+                        <button class="rooms__filter__item" data-id="sea">ВИД НА МОРЕ</button>
+                        <button class="rooms__filter__item" data-id="family">семейные</button>
+                    </div>
+                </div>
+                <div class="rooms__content">
+                    <div class="rooms__item active">
+                        <div class="rooms__item__image">
+                            <img src="images/room-img-1.jpg" alt="">
+                        </div>
+                        <div class="rooms__item__content">
+                            <div class="rooms__item__info">
+                                <div>
+                                    <h3 class="rooms__item__title">Студия</h3>
+                                    <div class="rooms__item__chars">
+                                        <div class="rooms__item__char">
+                                            <img src="images/svg/guest-icon.svg" alt="">
+                                            <p>2 гостя</p>
+                                        </div>
+                                        <div class="rooms__item__char">
+                                            <img src="images/svg/bed-icon.svg" alt="">
+                                            <p>King-size</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="rooms__item__square">20 м<sup>2</sup></p>
+                            </div>
+                            <div class="rooms__item__footer">
+                                <div class="rooms__item__price">
+                                    <span>от</span>
+                                    <p>6700 ₽</p>
+                                </div>
+                                <a href="#" class="rooms__item__btn">Выбрать</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rooms__item active" data-id="family">
+                        <div class="rooms__item__image">
+                            <img src="images/room-img-2.jpg" alt="">
+                        </div>
+                        <div class="rooms__item__content">
+                            <div class="rooms__item__info">
+                                <div>
+                                    <h3 class="rooms__item__title">Студия +1</h3>
+                                    <div class="rooms__item__chars">
+                                        <div class="rooms__item__char">
+                                            <img src="images/svg/guests-icon.svg" alt="">
+                                            <p>3 гостя</p>
+                                        </div>
+                                        <div class="rooms__item__char">
+                                            <img src="images/svg/mountains-icon.svg" alt="">
+                                            <p>Вид на горы</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="rooms__item__square">35 м<sup>2</sup></p>
+                            </div>
+                            <div class="rooms__item__footer">
+                                <div class="rooms__item__price">
+                                    <span>от</span>
+                                    <p>9700 ₽</p>
+                                </div>
+                                <a href="#" class="rooms__item__btn">Выбрать</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rooms__item active" data-id="sea">
+                        <div class="rooms__item__image">
+                            <img src="images/room-img-3.jpg" alt="">
+                        </div>
+                        <div class="rooms__item__content">
+                            <div class="rooms__item__info">
+                                <div>
+                                    <h3 class="rooms__item__title">Апартаменты</h3>
+                                    <div class="rooms__item__chars">
+                                        <div class="rooms__item__char">
+                                            <img src="images/svg/many-guests-icon.svg" alt="">
+                                            <p>2 гостя</p>
+                                        </div>
+                                        <div class="rooms__item__char">
+                                            <img src="images/svg/sea-icon.svg" alt="">
+                                            <p>Вид на море</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="rooms__item__square">50 м<sup>2</sup></p>
+                            </div>
+                            <div class="rooms__item__footer">
+                                <div class="rooms__item__price">
+                                    <span>от</span>
+                                    <p>12000 ₽</p>
+                                </div>
+                                <a href="#" class="rooms__item__btn">Выбрать</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="infrastructure">
+            <div class="container infrastructure__content">
+                <div class="infrastructure__item">
+                    <div class="infrastructure__item__image">
+                        <img src="images/svg/infrastructure-img-1.svg" alt="">
+                    </div>
+                    <div class="infrastructure__item__content">
+                        <p>Пляж</p>
+                        <span>10 минут пешком</span>
+                    </div>
+                </div>
+                <div class="infrastructure__item">
+                    <div class="infrastructure__item__image">
+                        <img src="images/svg/infrastructure-img-2.svg" alt="">
+                    </div>
+                    <div class="infrastructure__item__content">
+                        <p>Бассейн</p>
+                        <span>На крыше с подогревом</span>
+                    </div>
+                </div>
+                <div class="infrastructure__item">
+                    <div class="infrastructure__item__image">
+                        <img src="images/svg/infrastructure-img-3.svg" alt="">
+                    </div>
+                    <div class="infrastructure__item__content">
+                        <p>Ресторан</p>
+                        <span>Европейская кухня</span>
+                    </div>
+                </div>
+                <div class="infrastructure__item">
+                    <div class="infrastructure__item__image">
+                        <img src="images/svg/infrastructure-img-4.svg" alt="">
+                    </div>
+                    <div class="infrastructure__item__content">
+                        <p>Парк</p>
+                        <span>3,5 Га территории</span>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-light">ПОДРОБНЕЕ</a>
+            </div>
+        </section>
+        <section class="utp">
+            <div class="container utp__content">
+                <div class="utp__item">
+                    <div class="utp__item__header">
+                        <p class="utp__item__title">Абхазия</p>
+                        <o class="utp__item__subtitle">Страна души, где горы встречаются с морем.</o>
+                    </div>
+                    <div class="utp__item__content">
+                        <div class="utp__facts">
+                            <div class="utp__fact">
+                                <img src="images/svg/utp-fact-img-1.svg" alt="">
+                                <div>
+                                    <p class="utp__fact__title">Безвизовый режим</p>
+                                    <p class="utp__fact__subtitle">Свободный въезд для граждан РФ по <br>внутреннему паспорту.</p>
+                                </div>
+                            </div>
+                            <div class="utp__fact">
+                                <img src="images/svg/utp-fact-img-2.svg" alt="">
+                                <div>
+                                    <p class="utp__fact__title">Тёплый сезон</p>
+                                    <p class="utp__fact__subtitle">Купальный сезон с апреля по ноябрь. <br>Субтропический климат.</p>
+                                </div>
+                            </div>
+                            <div class="utp__fact">
+                                <img src="images/svg/utp-fact-img-3.svg" alt="">
+                                <div>
+                                    <p class="utp__fact__title">Культурная близость</p>
+                                    <p class="utp__fact__subtitle">Русскоязычное население, общее <br>историческое прошлое.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="utp__item">
+                    <div class="utp__item__header">
+                        <p class="utp__item__title">Рядом</p>
+                        <p class="utp__item__subtitle">Легендарные места в доступности.</p>
+                    </div>
+                    <div class="utp__places">
+                        <div class="utp__place">
+                            <p class="utp__place__title">Дача купца Силина</p>
+                            <img src="images/utp-place-img-1.jpg" alt="">
+                        </div>
+                        <div class="utp__place">
+                            <p class="utp__place__title">Кинотеатр Гагра, <br>Старая Гагра</p>
+                            <img src="images/utp-place-img-2.jpg" alt="">
+                        </div>
+                        <div class="utp__place">
+                            <p class="utp__place__title">Кинотеатр Гагра, <br>Старая Гагра</p>
+                            <img src="images/utp-place-img-3.jpg" alt="">
+                        </div>
+                        <div class="utp__place">
+                            <p class="utp__place__title">Новый Афон</p>
+                            <img src="images/utp-place-img-4.jpg" alt="">
+                        </div>
+                    </div>
+                    <a href="#" class="btn">
+                        <img src="images/svg/map-icon.svg" alt="">
+                        <span>открыть карту</span>
+                    </a>
+                </div>
+                <div class="utp__item utp__item_spec">
+                    <div class="utp__item__header">
+                        <p class="utp__item__title">Почему «Гранат»</p>
+                        <p class="utp__item__subtitle">Преимущества вашего выбора.</p>
+                    </div>
+                    <ul class="utp__list">
+                        <li>Закрытая территория<span>Безопасность и приватность</span></li>
+                        <li>3.5 Га парк-комплекс<span>Многоярусное озеленение</span></li>
+                        <li>Собственный SPA и бассейн<span>Отдых круглый год</span></li>
+                        <li>Сервисная компания<span>Обслуживание номеров 24/7</span></li>
+                        <li>Инвестиционная доходность<span>Пассивный доход от сдачи</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer__wrapper">
+            <div class="footer__content">
+                <div class="footer__card footer__card_spec">
+                    <a href="index.html" class="footer__logo">
+                        <img src="images/svg/logo.svg" alt="">
+                    </a>
+                    <div class="footer__description">Уникальный гостиничный <br>комплекс в сердце Гагры. Комфорт <br>европейского уровня с абхазским <br>гостеприимством.</div>
+                    <div class="footer__links">
+                        <div class="footer__link">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 22C17.523 22 22 19.986 22 17.5C22 16.234 20.837 15.09 18.965 14.271C17.823 16.367 16.082 18.174 13.87 19.119C13.2786 19.3704 12.6426 19.5 12 19.5C11.3574 19.5 10.7214 19.3704 10.13 19.119C7.918 18.174 6.177 16.367 5.035 14.272C3.163 15.089 2 16.234 2 17.5C2 19.986 6.477 22 12 22Z" fill="#F3C357"/>
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M5 8.515C5 4.917 8.134 2 12 2C15.866 2 19 4.917 19 8.515C19 12.085 16.766 16.25 13.28 17.74C12.8751 17.9116 12.4398 18.0001 12 18.0001C11.5602 18.0001 11.1249 17.9116 10.72 17.74C7.234 16.25 5 12.084 5 8.515ZM12 11C12.5304 11 13.0391 10.7893 13.4142 10.4142C13.7893 10.0391 14 9.53043 14 9C14 8.46957 13.7893 7.96086 13.4142 7.58579C13.0391 7.21071 12.5304 7 12 7C11.4696 7 10.9609 7.21071 10.5858 7.58579C10.2107 7.96086 10 8.46957 10 9C10 9.53043 10.2107 10.0391 10.5858 10.4142C10.9609 10.7893 11.4696 11 12 11Z" fill="#F3C357"/>
+                            </svg>
+                            <div class="footer__link__content">
+                                <span>АДРЕС</span>
+                                <p>Абхазия, г. Гагра, пр. В.Ардзинба</p>
+                            </div>
+                        </div>
+                        <div class="footer__link">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79C8.06 13.62 10.38 15.93 13.21 17.38L15.41 15.18C15.68 14.91 16.08 14.82 16.43 14.94C17.55 15.31 18.76 15.51 20 15.51C20.55 15.51 21 15.96 21 16.51V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="#F3C357"/>
+                            </svg>
+                            <div class="footer__link__content">
+                                <span>ТЕЛЕФОН</span>
+                                <a href="tel:+73512465050">+7(351) 246-50-50</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer__card">
+                    <p class="footer__card__title">Помощь</p>
+                    <ul class="footer__card__list">
+                        <li><a href="#">Правила проживания</a></li>
+                        <li><a href="#">Отмена и возврат</a></li>
+                        <li><a href="#">Часто задаваемые вопросы</a></li>
+                        <li><a href="#">Служба поддержки</a></li>
+                        <li><a href="#">Как добраться</a></li>
+                    </ul>
+                    <a href="#" class="btn">ЛИЧНЫЙ КАБИНЕТ</a>
+                </div>
+                <div class="footer__card">
+                    <p class="footer__card__title">МЕНЮ</p>
+                    <nav class="footer__card__menu">
+                        <ul>
+                            <li><a href="#">Номера и цены</a></li>
+                            <li><a href="#">О комплексе</a></li>
+                            <li><a href="#">Инфраструктура</a></li>
+                            <li><a href="#">Галерея</a></li>
+                            <li><a href="#">Абхазия</a></li>
+                            <li><a href="#">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer__card">
+                    <p class="footer__card__title">МЫ В СОЦСЕТЯХ</p>
+                    <div class="socials">
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/max-icon.svg" alt="">
+                        </a>
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/vk-icon.svg" alt="">
+                        </a>
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/dzen-icon.svg" alt="">
+                        </a>
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/rutube-icon.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="footer__payment">
+                        <p class="footer__payment__title">безопасная оплата</p>
+                        <img src="images/footer-payment-img.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 Гостиничный комплекс «Гранат»</p>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Договор оферты</a>
+            </div>
+        </div>
+    </footer>
+    <script src="js/jquery/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery/jquery.form.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
