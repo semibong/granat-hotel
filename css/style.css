@@ -82,6 +82,16 @@
   font-weight: 100;
   font-style: normal;
 }
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 html {
   scroll-behavior: smooth;
   font-size: 0.5208333333vw;
@@ -558,7 +568,7 @@ a:hover {
   position: fixed;
   display: none;
   width: 100%;
-  height: calc(100vh - 7rem);
+  height: calc(100dvh - 7rem);
   background-color: rgba(25, 26, 46, 0.5);
   backdrop-filter: blur(10px);
   box-sizing: border-box;
@@ -1011,13 +1021,7 @@ a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  animation: fadeInUp 0.5s ease both;
 }
-.hero__utp__item:nth-child(1) { animation-delay: 1.0s; }
-.hero__utp__item:nth-child(2) { animation-delay: 1.15s; }
-.hero__utp__item:nth-child(3) { animation-delay: 1.3s; }
-.hero__utp__item:nth-child(4) { animation-delay: 1.45s; }
-.hero__utp__item:nth-child(5) { animation-delay: 1.6s; }
 @media (max-width: 992px) {
   .hero__utp__item:nth-of-type(n+4) {
     display: none;
@@ -1060,11 +1064,6 @@ a:hover {
   .hero__utp__item p br {
     display: initial;
   }
-}
-
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(32px); }
-  to   { opacity: 1; transform: translateY(0); }
 }
 
 .rooms {
