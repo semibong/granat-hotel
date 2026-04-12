@@ -6,8 +6,17 @@
     color: #FEFEFE;
     margin: 0 0 3rem;
 
+    @media #{$lg} {
+        font-size: 3rem;
+        margin: 0 0 2rem;
+    }
+
     &:has(+ .subtitle) {
         margin: 0 0 1.5rem;
+
+        @media #{$lg} {
+            margin: 0 0 0.5rem;
+        }
     }
 }
 
@@ -16,4 +25,9 @@
     font-size: 1.8rem;
     line-height: 2.5rem;
     color: #9CA2B0;
+
+    @media #{$lg} {
+        font-size: 1.4rem;
+        line-height: 1.4rem;
+    }
 }

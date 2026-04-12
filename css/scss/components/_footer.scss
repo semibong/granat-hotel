@@ -1,6 +1,10 @@
 .footer {
     margin-bottom: 2.5rem;
 
+    @media #{$lg} {
+        margin-bottom: 1.7rem;
+    }
+
     &__wrapper {
         background-color: #141720;
         box-sizing: border-box;
@@ -14,6 +18,12 @@
         gap: 6rem;
         padding: 5.4rem;
         box-sizing: border-box;
+
+        @media #{$lg} {
+            flex-direction: column;
+            gap: 1rem;
+            padding: 0.8rem 0.6rem 1.2rem;
+        }
     }
 
     &__card {
@@ -26,6 +36,12 @@
         border: #20232A 1px solid;
         border-radius: 1rem;
 
+        @media #{$lg} {
+            width: 100%;
+            height: auto;
+            padding: 1.8rem 1.4rem 1.5rem;
+        }
+
         &__title {
             font-size: 2.5rem;
             line-height: 3rem;
@@ -33,6 +49,12 @@
             color: #fff;
             padding-bottom: 1.3rem;
             border-bottom: #2C2F36 1px solid;
+
+            @media #{$lg} {
+                font-size: 2rem;
+                line-height: 2rem;
+                padding-bottom: 1.7rem;
+            }
         }
 
         &__list {
@@ -42,6 +64,12 @@
             gap: 1rem;
             padding-left: 0;
             margin: 3rem 0 0;
+
+            @media #{$lg} {
+                gap: 0.5rem;
+                padding-left: 1rem;
+                margin: 1rem 0;
+            }
 
             li {
                 a {
@@ -69,25 +97,12 @@
             }
         }
 
-        &__menu {
+        .menu {
             margin-top: 2rem;
 
-            ul {
-                list-style: none;
-                padding-left: 0;
-                margin: 0;
-
-                li {
-                    a {
-                        font-size: 2rem;
-                        line-height: 4.2rem;
-                        color: #9CA2AE;
-
-                        &:hover {
-                            color: $color-primary;
-                        }
-                    }
-                }
+            @media #{$lg} {
+                padding-left: 1rem;
+                margin: 1.3rem 0 0.5rem;
             }
         }
 
@@ -102,6 +117,16 @@
 
         .socials {
             margin: 3.5rem 0 5rem;
+
+            @media #{$lg} {
+                margin: 2.2rem 0 3.3rem;
+            }
+        }
+
+        .payment {
+            @media #{$lg} {
+                margin-bottom: 0.7rem;
+            }
         }
 
         &_spec {
@@ -109,6 +134,10 @@
             padding-top: 1.2rem;
             border: none;
             z-index: 1;
+
+            @media #{$lg} {
+                padding: 1.7rem 1.7rem 3rem;
+            }
 
             &::before {
                 content: '';
@@ -129,10 +158,17 @@
                 height: 41.7rem;
                 background-color: #313355;
                 border-radius: 50%;
-                filter: blur(15rem);
+                filter: blur(150px);
                 z-index: -2;
                 top: 10.7rem;
                 left: -3rem;
+
+                @media #{$lg} {
+                    width: 32.2rem;
+                    height: 32.2rem;
+                    top: -11.5rem;
+                    left: 2.3rem;
+                }
             }
         }
     }
@@ -142,6 +178,11 @@
         width: 100%;
         height: auto;
         margin-bottom: 3rem;
+
+        @media #{$lg} {
+            width: 25.5rem;
+            margin-bottom: 1.6rem;
+        }
 
         img {
             width: 100%;
@@ -155,6 +196,18 @@
         font-size: 1.6rem;
         line-height: 2.2rem;
         color: #9CA4AF;
+
+        @media #{$lg} {
+            font-size: 1.4rem;
+            line-height: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        br {
+            @media #{$lg} {
+                display: none;
+            }
+        }
     }
 
     &__links {
@@ -162,6 +215,11 @@
         flex-direction: column;
         gap: 2.2rem;
         margin-top: auto;
+
+        @media #{$lg} {
+            gap: 1.1rem;
+            margin-top: 0;
+        }
     }
 
     &__link {
@@ -182,6 +240,11 @@
                 line-height: 2.5rem;
                 text-transform: uppercase;
                 color: #9BA3B0;
+
+                @media #{$lg} {
+                    font-size: 1.4rem;
+                    line-height: 2rem;
+                }
             }
 
             p, a {
@@ -189,6 +252,11 @@
                 line-height: 2.5rem;
                 text-wrap: nowrap;
                 color: #fff;
+
+                @media #{$lg} {
+                    font-size: 1.6rem;
+                    line-height: 2rem;
+                }
             }
 
             a {
@@ -196,24 +264,6 @@
                     color: $color-primary;
                 }
             }
-        }
-    }
-
-    &__payment {
-        &__title {
-            font-weight: 500;
-            font-size: 2.3rem;
-            line-height: 3rem;
-            text-transform: uppercase;
-            color: #6B717F;
-            margin-bottom: 1.5rem;
-        }
-
-        img {
-            width: 25rem;
-            height: 5rem;
-            object-fit: contain;
-            object-position: center;
         }
     }
 
@@ -229,10 +279,21 @@
         border-top: #27272F 1px solid;
         border-radius: 0 0 2rem 2rem;
 
+        @media #{$lg} {
+            gap: 0;
+            flex-direction: column;
+            height: auto;
+            padding: 1.6rem 0 2rem;
+        }
+
         a {
             font-size: 1.4rem;
             line-height: 3rem;
             color: #6B717F;
+
+            @media #{$lg} {
+                line-height: 2rem;
+            }
 
             &:hover {
                 color: $color-primary;
@@ -244,5 +305,9 @@
         font-size: 1.4rem;
         line-height: 3rem;
         color: #6B717F;
+
+        @media #{$lg} {
+            line-height: 2rem;
+        }
     }
 }

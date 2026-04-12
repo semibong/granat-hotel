@@ -1,0 +1,20 @@
+.slider {
+    &-progressbar {
+        position: absolute;
+        width: 66rem !important;
+        height: 0.2rem !important;
+        background-color: #414051;
+        transform: translateX(-50%);
+        top: auto !important;
+        left: 50% !important;
+        bottom: 0;
+
+        @media #{$lg} {
+            width: 27.8rem !important;
+        }
+
+        span {
+            background-color: $color-primary !important;
+        }
+    }
+}

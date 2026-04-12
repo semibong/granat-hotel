@@ -6,11 +6,13 @@
     <title>Отель «Гранат»</title>
     <link rel="shortcut icon" href="images/svg/favicon.svg" type="image/x-icon">
     <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="js/swiper/swiper-bundle.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header class="header">
         <div class="container header__content">
+            <button class="header__burger-btn"><span></span><span></span><span></span></button>
             <a href="index.html" class="header__logo">
                 <img src="images/svg/logo.svg" alt="">
             </a>
@@ -24,10 +26,52 @@
             </nav>
             <div class="header__buttons">
                 <a href="#" class="header__lang">RU / EN</a>
-                <a href="#" class="header__login">ВОЙТИ</a>
+                <a href="#" class="header__login"><span>ВОЙТИ</span></a>
             </div>
         </div>
     </header>
+    <div class="burger">
+        <div class="burger__content">
+            <button class="burger__close">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 20L4 4M20 4L4 20" stroke="#D0D1E2" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#">Номера и цены</a></li>
+                    <li><a href="#">О комплексе</a></li>
+                    <li><a href="#">Инфраструктура</a></li>
+                    <li><a href="#">Галерея</a></li>
+                    <li><a href="#">Абхазия</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="burger__bottom">
+                <a href="#" class="btn btn-light">ВОЙТИ</a>
+                <div class="burger__links">
+                    <div class="socials">
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/max-icon.svg" alt="">
+                        </a>
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/vk-icon.svg" alt="">
+                        </a>
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/dzen-icon.svg" alt="">
+                        </a>
+                        <a href="#" class="socials__item">
+                            <img src="images/svg/rutube-icon.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="payment">
+                        <p class="payment__title">безопасная оплата</p>
+                        <img src="images/payment-img.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
     <main>
         <section class="hero">
             <div class="hero__content">
@@ -52,7 +96,7 @@
                         </div>
                     </div>
                     <div class="hero__form__field">
-                        <span>ВЫЕЗД</span>
+                        <span>ГОСТИ</span>
                         <div class="hero__form__input hero__form__input_guests">
                             <select name="guests" id="guests">
                                 <option value="2">2 Взрослых</option>
@@ -73,19 +117,19 @@
                         <div class="hero__utp__item__image">
                             <img src="images/svg/hero-utp-img-1.svg" alt="">
                         </div>
-                        <p>БАССЕЙН НА КРЫШЕ</p>
+                        <p>БАССЕЙН НА <br>КРЫШЕ</p>
                     </div>
                     <div class="hero__utp__item">
                         <div class="hero__utp__item__image">
                             <img src="images/svg/hero-utp-img-2.svg" alt="">
                         </div>
-                        <p>10 МИН ДО МОРЯ</p>
+                        <p>10 МИН <br>ДО МОРЯ</p>
                     </div>
                     <div class="hero__utp__item">
                         <div class="hero__utp__item__image">
                             <img src="images/svg/hero-utp-img-3.svg" alt="">
                         </div>
-                        <p>ЗАКРЫТАЯ ТЕРРИТОРИЯ</p>
+                        <p>ЗАКРЫТАЯ <br>ТЕРРИТОРИЯ</p>
                     </div>
                     <div class="hero__utp__item">
                         <div class="hero__utp__item__image">
@@ -115,97 +159,101 @@
                         <button class="rooms__filter__item" data-id="family">семейные</button>
                     </div>
                 </div>
-                <div class="rooms__content">
-                    <div class="rooms__item active">
-                        <div class="rooms__item__image">
-                            <img src="images/room-img-1.jpg" alt="">
-                        </div>
-                        <div class="rooms__item__content">
-                            <div class="rooms__item__info">
-                                <div>
-                                    <h3 class="rooms__item__title">Студия</h3>
-                                    <div class="rooms__item__chars">
-                                        <div class="rooms__item__char">
-                                            <img src="images/svg/guest-icon.svg" alt="">
-                                            <p>2 гостя</p>
-                                        </div>
-                                        <div class="rooms__item__char">
-                                            <img src="images/svg/bed-icon.svg" alt="">
-                                            <p>King-size</p>
+                <div class="swiper rooms__slider">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide rooms__item">
+                            <div class="rooms__item__image">
+                                <img src="images/room-img-1.jpg" alt="">
+                            </div>
+                            <div class="rooms__item__content">
+                                <div class="rooms__item__info">
+                                    <div>
+                                        <h3 class="rooms__item__title">Студия</h3>
+                                        <div class="rooms__item__chars">
+                                            <div class="rooms__item__char">
+                                                <img src="images/svg/guest-icon.svg" alt="">
+                                                <p>2 гостя</p>
+                                            </div>
+                                            <div class="rooms__item__char">
+                                                <img src="images/svg/bed-icon.svg" alt="">
+                                                <p>King-size</p>
+                                            </div>
                                         </div>
                                     </div>
+                                    <p class="rooms__item__square">20 м<sup>2</sup></p>
                                 </div>
-                                <p class="rooms__item__square">20 м<sup>2</sup></p>
+                                <div class="rooms__item__footer">
+                                    <div class="rooms__item__price">
+                                        <span>от</span>
+                                        <p>6700 ₽</p>
+                                    </div>
+                                    <a href="#" class="rooms__item__btn">Выбрать</a>
+                                </div>
                             </div>
-                            <div class="rooms__item__footer">
-                                <div class="rooms__item__price">
-                                    <span>от</span>
-                                    <p>6700 ₽</p>
+                        </div>
+                        <div class="swiper-slide rooms__item" data-id="family">
+                            <div class="rooms__item__image">
+                                <img src="images/room-img-2.jpg" alt="">
+                                <div class="rooms__item__tag">популярный</div>
+                            </div>
+                            <div class="rooms__item__content">
+                                <div class="rooms__item__info">
+                                    <div>
+                                        <h3 class="rooms__item__title">Студия +1</h3>
+                                        <div class="rooms__item__chars">
+                                            <div class="rooms__item__char">
+                                                <img src="images/svg/guests-icon.svg" alt="">
+                                                <p>3 гостя</p>
+                                            </div>
+                                            <div class="rooms__item__char">
+                                                <img src="images/svg/mountains-icon.svg" alt="">
+                                                <p>Вид на горы</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="rooms__item__square">35 м<sup>2</sup></p>
                                 </div>
-                                <a href="#" class="rooms__item__btn">Выбрать</a>
+                                <div class="rooms__item__footer">
+                                    <div class="rooms__item__price">
+                                        <span>от</span>
+                                        <p>9700 ₽</p>
+                                    </div>
+                                    <a href="#" class="rooms__item__btn">Выбрать</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide rooms__item" data-id="sea">
+                            <div class="rooms__item__image">
+                                <img src="images/room-img-3.jpg" alt="">
+                            </div>
+                            <div class="rooms__item__content">
+                                <div class="rooms__item__info">
+                                    <div>
+                                        <h3 class="rooms__item__title">Апартаменты</h3>
+                                        <div class="rooms__item__chars">
+                                            <div class="rooms__item__char">
+                                                <img src="images/svg/many-guests-icon.svg" alt="">
+                                                <p>2 гостя</p>
+                                            </div>
+                                            <div class="rooms__item__char">
+                                                <img src="images/svg/sea-icon.svg" alt="">
+                                                <p>Вид на море</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="rooms__item__square">50 м<sup>2</sup></p>
+                                </div>
+                                <div class="rooms__item__footer">
+                                    <div class="rooms__item__price">
+                                        <span>от</span>
+                                        <p>12000 ₽</p>
+                                    </div>
+                                    <a href="#" class="rooms__item__btn">Выбрать</a>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="rooms__item active" data-id="family">
-                        <div class="rooms__item__image">
-                            <img src="images/room-img-2.jpg" alt="">
-                        </div>
-                        <div class="rooms__item__content">
-                            <div class="rooms__item__info">
-                                <div>
-                                    <h3 class="rooms__item__title">Студия +1</h3>
-                                    <div class="rooms__item__chars">
-                                        <div class="rooms__item__char">
-                                            <img src="images/svg/guests-icon.svg" alt="">
-                                            <p>3 гостя</p>
-                                        </div>
-                                        <div class="rooms__item__char">
-                                            <img src="images/svg/mountains-icon.svg" alt="">
-                                            <p>Вид на горы</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <p class="rooms__item__square">35 м<sup>2</sup></p>
-                            </div>
-                            <div class="rooms__item__footer">
-                                <div class="rooms__item__price">
-                                    <span>от</span>
-                                    <p>9700 ₽</p>
-                                </div>
-                                <a href="#" class="rooms__item__btn">Выбрать</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="rooms__item active" data-id="sea">
-                        <div class="rooms__item__image">
-                            <img src="images/room-img-3.jpg" alt="">
-                        </div>
-                        <div class="rooms__item__content">
-                            <div class="rooms__item__info">
-                                <div>
-                                    <h3 class="rooms__item__title">Апартаменты</h3>
-                                    <div class="rooms__item__chars">
-                                        <div class="rooms__item__char">
-                                            <img src="images/svg/many-guests-icon.svg" alt="">
-                                            <p>2 гостя</p>
-                                        </div>
-                                        <div class="rooms__item__char">
-                                            <img src="images/svg/sea-icon.svg" alt="">
-                                            <p>Вид на море</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <p class="rooms__item__square">50 м<sup>2</sup></p>
-                            </div>
-                            <div class="rooms__item__footer">
-                                <div class="rooms__item__price">
-                                    <span>от</span>
-                                    <p>12000 ₽</p>
-                                </div>
-                                <a href="#" class="rooms__item__btn">Выбрать</a>
-                            </div>
-                        </div>
-                    </div>
+                    <div class="slider-progressbar"></div>
                 </div>
             </div>
         </section>
@@ -370,7 +418,7 @@
                 </div>
                 <div class="footer__card">
                     <p class="footer__card__title">МЕНЮ</p>
-                    <nav class="footer__card__menu">
+                    <nav class="menu">
                         <ul>
                             <li><a href="#">Номера и цены</a></li>
                             <li><a href="#">О комплексе</a></li>
@@ -397,9 +445,9 @@
                             <img src="images/svg/rutube-icon.svg" alt="">
                         </a>
                     </div>
-                    <div class="footer__payment">
-                        <p class="footer__payment__title">безопасная оплата</p>
-                        <img src="images/footer-payment-img.jpg" alt="">
+                    <div class="payment">
+                        <p class="payment__title">безопасная оплата</p>
+                        <img src="images/payment-img.jpg" alt="">
                     </div>
                 </div>
             </div>
@@ -412,6 +460,7 @@
     </footer>
     <script src="js/jquery/jquery-3.7.1.min.js"></script>
     <script src="js/jquery/jquery.form.min.js"></script>
+    <script src="js/swiper/swiper-bundle.js"></script>
     <script src="js/index.js"></script>
 </body>
 </html>

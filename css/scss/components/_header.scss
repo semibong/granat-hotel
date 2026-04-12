@@ -15,6 +15,49 @@
         border: rgba(#fff, 0.1) 1px solid;
         border-radius: 1rem;
         margin-top: 2.3rem;
+
+        @media #{$lg} {
+            justify-content: space-between;
+            width: 100%;
+            height: 7rem;
+            padding: 0 1.4rem 0 2rem;
+            border: none;
+            border-radius: 0;
+            margin: 0;
+        }
+    }
+
+    &__burger-btn {
+        display: none;
+        flex-direction: column;
+        gap: 0.4rem;
+        width: 5rem;
+        height: 5rem;
+        background-color: transparent;
+        padding: 1.95rem 0.75rem;
+        border: none;
+        margin-left: -0.75rem;
+
+        @media #{$lg} {
+            display: flex;
+        }
+
+        &:hover {
+            span {
+                background-color: $color-primary;
+            }
+        }
+
+        span {
+            width: 100%;
+            height: 1px;
+            background-color: #D9D9D9;
+            transition: all .2s linear;
+
+            &:last-of-type {
+                width: calc(100% - 0.8rem);
+            }
+        }
     }
 
     &__logo {
@@ -23,6 +66,12 @@
         width: auto;
         height: 4.7rem;
         margin-right: 13.2rem;
+
+        @media #{$lg} {
+            width: 20.1rem;
+            height: 4.2rem;
+            margin-right: 0;
+        }
 
         img {
             width: 100%;
@@ -34,6 +83,10 @@
 
     &__menu {
         height: -webkit-fill-available;
+
+        @media #{$lg} {
+            display: none;
+        }
 
         ul {
             list-style: none;
@@ -68,6 +121,10 @@
         gap: 4.2rem;
         height: -webkit-fill-available;
         margin-left: auto;
+
+        @media #{$lg} {
+            margin-left: 0;
+        }
     }
 
     &__lang {
@@ -76,6 +133,10 @@
         height: 100%;
         font-size: 1.4rem;
         color: #D3D5DC;
+
+        @media #{$lg} {
+            display: none;
+        }
 
         &:hover {
             color: $color-primary;
@@ -86,6 +147,7 @@
         font-size: 1.4rem;
         text-transform: uppercase;
         color: $color-primary;
+        position: relative;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -99,10 +161,55 @@
         border-radius: 0.4rem;
         transition: all .2s linear;
 
+        @media #{$lg} {
+            min-width: 0;
+            width: 5rem;
+            height: 4.2rem;
+        }
+
         &:hover {
             color: $color-background;
             background-color: $color-primary;
             border-color: $color-primary;
+
+            &::before {
+                opacity: 0;
+            }
+
+            &::after {
+                opacity: 1;
+            }
+        }
+
+        span {
+            @media #{$lg} {
+                display: none;
+            }
+        }
+
+        &::before, &::after {
+            content: none;
+            position: absolute;
+            width: 2.4rem;
+            height: 2.4rem;
+            pointer-events: none;
+            transition: all .2s linear;
+            transform: translate(-50%, -50%);
+            top: 50%;
+            left: 50%;
+
+            @media #{$lg} {
+                content: '';
+            }
+        }
+
+        &::before {
+            background: url(../images/svg/login-icon.svg) no-repeat center / contain;
+        }
+
+        &::after {
+            background: url(../images/svg/login-active-icon.svg) no-repeat center / contain;
+            opacity: 0;
         }
     }
 }
