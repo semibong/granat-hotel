@@ -106,6 +106,7 @@ body {
   font-family: "Roboto", Arial, sans-serif;
   font-size: 1.6rem;
   background-color: #191A2E;
+  overflow-x: hidden;
 }
 body.noscroll {
   position: fixed;
@@ -723,6 +724,8 @@ a:hover {
   background-color: rgba(217, 217, 217, 0.02);
   box-sizing: border-box;
   padding: 1.8rem 0 2rem;
+  animation: fadeInUp 0.6s ease both;
+  animation-delay: 0.2s;
   border: rgba(255, 255, 255, 0.08) 1px solid;
   border-radius: 2rem;
   margin-bottom: 20rem;
@@ -778,6 +781,8 @@ a:hover {
   display: flex;
   width: 100%;
   background-color: rgba(22, 25, 65, 0.6);
+  animation: fadeInUp 0.6s ease both;
+  animation-delay: 0.6s;
   backdrop-filter: blur(10px);
   box-sizing: border-box;
   border-radius: 1.2rem;
@@ -1006,7 +1011,13 @@ a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
+  animation: fadeInUp 0.5s ease both;
 }
+.hero__utp__item:nth-child(1) { animation-delay: 1.0s; }
+.hero__utp__item:nth-child(2) { animation-delay: 1.15s; }
+.hero__utp__item:nth-child(3) { animation-delay: 1.3s; }
+.hero__utp__item:nth-child(4) { animation-delay: 1.45s; }
+.hero__utp__item:nth-child(5) { animation-delay: 1.6s; }
 @media (max-width: 992px) {
   .hero__utp__item:nth-of-type(n+4) {
     display: none;
@@ -1049,6 +1060,11 @@ a:hover {
   .hero__utp__item p br {
     display: initial;
   }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
 .rooms {

@@ -1,3 +1,10 @@
+AOS.init({
+    duration: 500,
+    easing: 'ease-out-cubic',
+    once: true,
+    offset: 80
+});
+
 $(document).ready(function() {
     let scrollTop = 0;
     window.addEventListener('scroll', function () {
