@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="js/swiper/swiper-bundle.css">
     <link rel="stylesheet" href="js/aos/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -19,10 +21,10 @@
             </a>
             <nav class="header__menu">
                 <ul>
-                    <li><a href="#">НОМЕРА</a></li>
-                    <li><a href="#">О КОМПЛЕКСЕ</a></li>
-                    <li><a href="#">АБХАЗИЯ</a></li>
-                    <li><a href="#">КОНТАКТЫ</a></li>
+                    <li><a href="#rooms">НОМЕРА</a></li>
+                    <li><a href="#infrastructure">О КОМПЛЕКСЕ</a></li>
+                    <li><a href="#utp">АБХАЗИЯ</a></li>
+                    <li><a href="#footer">КОНТАКТЫ</a></li>
                 </ul>
             </nav>
             <div class="header__buttons">
@@ -40,12 +42,12 @@
             </button>
             <nav class="menu">
                 <ul>
-                    <li><a href="#">Номера и цены</a></li>
-                    <li><a href="#">О комплексе</a></li>
+                    <li><a href="#rooms">Номера и цены</a></li>
+                    <li><a href="#infrastructure">О комплексе</a></li>
                     <li><a href="#">Инфраструктура</a></li>
                     <li><a href="#">Галерея</a></li>
-                    <li><a href="#">Абхазия</a></li>
-                    <li><a href="#">Контакты</a></li>
+                    <li><a href="#utp">Абхазия</a></li>
+                    <li><a href="#footer">Контакты</a></li>
                 </ul>
             </nav>
             <div class="burger__bottom">
@@ -85,15 +87,13 @@
                     <div class="hero__form__field">
                         <span>ЗАЕЗД</span>
                         <div class="hero__form__input hero__form__input_date">
-                            <span class="date-display">Выберите дату</span>
-                            <input type="date" name="date-1" id="date-1">
+                            <input type="text" name="date-1" id="date-1" placeholder="Выберите дату" readonly>
                         </div>
                     </div>
                     <div class="hero__form__field">
                         <span>ВЫЕЗД</span>
                         <div class="hero__form__input hero__form__input_date">
-                            <span class="date-display">Выберите дату</span>
-                            <input type="date" name="date-2" id="date-2">
+                            <input type="text" name="date-2" id="date-2" placeholder="Выберите дату" readonly>
                         </div>
                     </div>
                     <div class="hero__form__field">
@@ -148,6 +148,7 @@
             </div>
         </section>
         <section class="rooms">
+            <div class="anchor"id="rooms"></div>
             <div class="container">
                 <div class="rooms__header">
                     <div data-aos="fade-right">
@@ -259,6 +260,7 @@
             </div>
         </section>
         <section class="infrastructure">
+            <div class="anchor" id="infrastructure"></div>
             <div class="container infrastructure__content">
                 <div class="infrastructure__item" data-aos="fade-up" data-aos-delay="0">
                     <div class="infrastructure__item__image">
@@ -300,6 +302,7 @@
             </div>
         </section>
         <section class="utp">
+            <div class="anchor" id="utp"></div>
             <div class="container utp__content">
                 <div class="utp__item" data-aos="fade-up">
                     <div class="utp__item__header">
@@ -377,6 +380,7 @@
         </section>
     </main>
     <footer class="footer">
+        <div class="anchor" id="footer"></div>
         <div class="container footer__wrapper">
             <div class="footer__content">
                 <div class="footer__card footer__card_spec" data-aos="fade-up" data-aos-delay="0">
@@ -421,12 +425,12 @@
                     <p class="footer__card__title">МЕНЮ</p>
                     <nav class="menu">
                         <ul>
-                            <li><a href="#">Номера и цены</a></li>
-                            <li><a href="#">О комплексе</a></li>
+                            <li><a href="#rooms">Номера и цены</a></li>
+                            <li><a href="#infrastructure">О комплексе</a></li>
                             <li><a href="#">Инфраструктура</a></li>
                             <li><a href="#">Галерея</a></li>
-                            <li><a href="#">Абхазия</a></li>
-                            <li><a href="#">Контакты</a></li>
+                            <li><a href="#utp">Абхазия</a></li>
+                            <li><a href="#footer">Контакты</a></li>
                         </ul>
                     </nav>
                 </div>
@@ -463,6 +467,8 @@
     <script src="js/jquery/jquery.form.min.js"></script>
     <script src="js/swiper/swiper-bundle.js"></script>
     <script src="js/aos/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
     <script src="js/index.js"></script>
 </body>
 </html>

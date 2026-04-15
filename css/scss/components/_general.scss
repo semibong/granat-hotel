@@ -105,3 +105,12 @@ a {
         margin: 0 1.4rem;
     }
 }
+
+.anchor {
+    position: absolute;
+    top: -12rem;
+
+    @media #{$lg} {
+        top: -9rem;
+    }
+}

@@ -28,24 +28,42 @@ $(document).ready(function() {
         }
     });
 
-    $('.burger__close').on('click', function () {
+    $('.burger__close, .burger .menu a').on('click', function () {
         $('.burger').removeClass('burger-opened');
         $('body').removeClass('noscroll');
         window.scroll(0, scrollTop);
     });
 
-    const MONTHS = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+    var fpLocaleRu = {
+        weekdays: {
+            shorthand: ['Вс','Пн','Вт','Ср','Чт','Пт','Сб'],
+            longhand: ['Воскресенье','Понедельник','Вторник','Среда','Четверг','Пятница','Суббота']
+        },
+        months: {
+            longhand: ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'],
+            shorthand: ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек']
+        },
+        firstDay: 1
+    };
 
-    document.querySelectorAll('.hero__form__input_date input[type="date"]').forEach(function(input) {
-        var display = input.closest('.hero__form__input_date').querySelector('.date-display');
-        input.addEventListener('change', function() {
-            if (input.value) {
-                var parts = input.value.split('-');
-                var day = parseInt(parts[2]);
-                var month = parseInt(parts[1]);
-                display.textContent = day + ' ' + MONTHS[month - 1];
-            }
-        });
+    var fpConfig = {
+        locale: fpLocaleRu,
+        altInput: true,
+        altFormat: 'j F',
+        dateFormat: 'Y-m-d',
+        altInputClass: 'flatpickr-alt-input',
+        disableMobile: true,
+        minDate: 'today',
+        onReady: function(selectedDates, dateStr, instance) {
+            instance.altInput.placeholder = 'Выберите дату';
+        }
+    };
+
+    flatpickr('#date-1', fpConfig);
+    flatpickr('#date-2', fpConfig);
+
+    $('#guests').select2({
+        minimumResultsForSearch: Infinity
     });
 
     if ($('.rooms__slider').length) {
